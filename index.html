@@ -8,10 +8,40 @@
     <link rel="apple-touch-icon" href="/graceworship-app/icons/apple-touch-icon.png" />
     <meta name="theme-color" content="#b8611a" />
     <title>GraceWorship</title>
-    <script type="module" crossorigin src="/graceworship-app/assets/index-DwKVgH99.js"></script>
-    <link rel="stylesheet" crossorigin href="/graceworship-app/assets/index-Ci1WdbUk.css">
+    <style>
+      .boot-loading {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+        padding-top: 25vh;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK",
+          "PingFang SC", "Microsoft JhengHei", sans-serif;
+        color: #888;
+      }
+      .boot-spinner {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        border: 4px solid #6b4fa122;
+        border-top-color: #6b4fa1;
+        animation: boot-spin 0.9s linear infinite;
+      }
+      @keyframes boot-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+    <script type="module" crossorigin src="/graceworship-app/assets/index-dr6B90nh.js"></script>
+    <link rel="stylesheet" crossorigin href="/graceworship-app/assets/index-9e5McoAL.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="boot-loading">
+        <div class="boot-spinner"></div>
+        <p>GraceWorship 載入中…</p>
+      </div>
+    </div>
   </body>
 </html>
